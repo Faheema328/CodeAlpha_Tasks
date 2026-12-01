@@ -79,12 +79,8 @@ Thank you! Goodbye.
 
 ---
 
-## 📌 Task 2 - Stock Trading Platform
+## 📌 Task 2 - Stock Trading Platform | [Live Demo](https://stockflow-frontend-hazel.vercel.app/portfolio)
 A console-based Java program that simulates a basic stock trading environment with fixed, simulated prices.
-
-<!-- Uncomment after Stock_Trading_Platform is pushed:
-> A more advanced version is in my [Stock_Trading_Platform](https://github.com/Faheema328/Stock_Trading_Platform) repo.
--->
 
 **Features**
 - View available market stocks
